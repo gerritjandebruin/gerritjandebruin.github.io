@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="nl">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="author" content="Gerrit-Jan de Bruin" />
+  <meta name="description"
+    content="Metingen van broeikasgassen en luchtkwaliteit bij TNO: de meetmast in Cabauw en het Ruisdael observatorium, de meetwagen, ammoniakmetingen en het datamanagement daarachter." />
+  <meta name="keywords"
+    content="broeikasgassen, luchtkwaliteit, Ruisdael observatorium, Cabauw, ICOS, ACTRIS, meetwagen, TILDAS, ACSM, ammoniak, stikstof, NH3, Mini-DOAS, delta-denuder, CKAN, FAIR, datamanagement, TNO" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Broeikasgassen en luchtkwaliteit</title>
+  <link rel="alternate" hreflang="en" href="https://www.gerritjandebruin.nl/ghg-air-quality.html" />
+  <link rel="icon" type="image/x-icon" href="../assets/img/favicon.ico" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+
+<body class="bg-secondary container">
+  <main class="mt-4 bg-light rounded-4 p-3">
+    <div class="row justify-content-between align-items-center">
+      <div class="col-md-auto">
+        <h1 class="display-3">Broeikasgassen en luchtkwaliteit</h1>
+      </div>
+      <div class="col-md-auto"><a type="button" class="btn btn-outline-primary float-end" href=".">Home</a></div>
+    </div>
+    <div class="row">
+      <div class="col-12">
+        <p class="mt-3">Bij <a href="https://www.tno.nl/nl/over-tno/organisatie/units/circulaire-economie-milieu/omgevingswaarneming-modellering-analyse/">EMSA Petten</a> meten we broeikasgassen (zoals CO2, CH4 en N2O) en luchtverontreiniging (zoals fijnstof en ammoniak), op vaste meetstations en onderweg. Mijn rol is om die metingen bruikbaar te maken: ik ben verantwoordelijk voor de dataketen van instrument tot onderzoeker, en voor hoe we de data beheren en publiceren.</p>
+
+        <h2 class="display-6 mt-4">Cabauw en het Ruisdael observatorium</h2>
+        <img src="../images/Ruisdael.JPG" class="img-fluid rounded-4 my-3" alt="Schilderij van Ruisdael" />
+        <p>TNO is partner in het <a href="https://ruisdael-observatory.nl/">Ruisdael observatorium</a>, een landelijk observatorium voor metingen aan de atmosfeer, waarmee Nederland bijdraagt aan de Europese onderzoeksinfrastructuren ACTRIS en ICOS. Wij leveren metingen vanuit de meetmast in Cabauw, vanuit meetstations in Rotterdam en vanuit onze meetwagen en aerosoltrailer.</p>
+        <div class="ratio ratio-16x9 my-3"><iframe src="https://www.youtube.com/embed/FwgZ-RotrJ4"
+            title="#ExploreICOS: Cabauw station, the Netherlands" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe></div>
+        <p>Al deze instrumenten delen één dataketen: van Azure IoT Hub tot Parquet-bestanden die onderzoekers uitlezen met een Python-pakket. De naamgeving volgt de W3C/OGC-standaard SOSA/SSN voor sensordata, zodat de data zonder vertaalslag naar ACTRIS en RIVM kan.</p>
+
+        <h2 class="display-6 mt-4">Meetwagen</h2>
+        <img src="../images/measurement-van.JPG" class="img-fluid rounded-4 my-3" alt="Meetwagen" />
+        <p>De meetwagen is uitgerust met state-of-the-art analytische instrumenten, zoals een <a href="https://www.aerodyne.com/product/laser-trace-gas-and-isotope-analyzers/">TILDAS (Tunable Infrared Laser Direct Absorption Spectroscope)</a> en een <a href="https://www.aerodyne.com/product/aerosol-chemical-speciation-monitor/">ACSM (Aerosol Chemical Speciation Monitor)</a>, en afhankelijk van het project met andere instrumenten. Hij meet veel atmosferische stoffen (N2O, CO2, CH4, CO, C2H6, NH3, benzeen, roet en verschillende VOS) en aerosolen (grootte en chemische samenstelling) met 4 Hz. Lucht wordt bemonsterd via een roestvrijstalen inlaat aan de voorkant van de wagen op 3 meter hoogte. De wagen heeft ook een GPS, een Vaisala-windmeter en een AIS-ontvanger om schepen te lokaliseren.</p>
+        <p>Om emissies te schatten laten we vaak een tracergas vrij. Uit de verhouding tussen het gas van belang en de tracer berekenen we de emissie van de bron. Ik analyseer de data van de wagen, bijvoorbeeld bij stortplaatsen, aardgaslocaties en in de Rotterdamse haven.</p>
+        <div class="ratio ratio-16x9 my-3"><iframe src="https://www.youtube.com/embed/XTBME3sjJow"
+            title="Measurement campaign greenhouse gases and air quality Rotterdam | TNO" frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen></iframe></div>
+
+        <h2 class="display-6 mt-4">Ammoniak</h2>
+        <img src="../images/minidoas.jpg" class="img-fluid rounded-4 my-3" alt="Mini-DOAS" />
+        <p>Ammoniak (NH3) is lastig te meten, omdat het aan oppervlakken plakt. De Mini-DOAS, een kleine versie van Differentiële Optische Absorptie Spectroscopie, omzeilt dat met een open meetpad en meet daarnaast NO en SO2. We gebruiken hem in de <a href="https://nl.wikipedia.org/wiki/Meetmast_Cabauw">meetmast in Cabauw</a> en in meetcampagnes bij boerderijen. Bij Nieuwkoop liep een campagne met vijf delta-denuders, die ammoniak verzamelen op filters die elke maand werden gewisseld; ik berekende uit de flowmetingen hoeveel lucht er door elk filter was gezogen. Met de meetwagen hebben we ook ammoniak en methaan op de weg gemeten, om <a href="https://doi.org/10.5194/egusphere-2026-2838">landbouw en verkeer als bron te onderscheiden</a>.</p>
+
+        <h2 class="display-6 mt-4">Datamanagement</h2>
+        <img src="../images/ckan.png" class="img-fluid rounded-4 my-3" alt="CKAN-dataportaal" />
+        <p>Binnen TNO is er een grote behoefte om datasets beter vindbaar en herbruikbaar te maken. Ons eerste antwoord was <a href="https://ckan.org/">CKAN</a>, een open-source dataportaal, dat we met Docker en Azure hebben neergezet. Sindsdien is de vraag breder geworden: datamanagement in het algemeen. Welke data hebben we, wie mag erbij en hoe publiceren we volgens de FAIR-principes? Dat werk ik uit voor onze afdeling, bijvoorbeeld door afgeronde datasets te publiceren via DANS of Zenodo in plaats van een eigen repository te bouwen.</p>
+
+        <h5 class="mt-4">Lees meer:</h5>
+        <p class="d-flex flex-wrap gap-1">
+          <a href="https://ruisdael-observatory.nl/" class="btn btn-primary" role="button">Ruisdael observatorium</a>
+          <a href="https://doi.org/10.5194/egusphere-2026-2838" class="btn btn-primary" role="button">Preprint ammoniak en methaan</a>
+          <a href="https://dataplatform.knmi.nl/" class="btn btn-primary" role="button">KNMI-dataplatform (vergelijkbaar met onze CKAN)</a>
+        </p>
+      </div>
+    </div>
+  </main>
+</body>
