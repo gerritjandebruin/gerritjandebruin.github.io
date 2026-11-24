@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="author" content="Gerrit-Jan de Bruin" />
+  <meta name="description"
+    content="Policy Compass is a proof of concept that combines data from several policy domains to support spatial choices for a healthy living environment." />
+  <meta name="keywords"
+    content="Policy Compass, healthy living environment, spatial planning, municipality, Eindhoven, Limbeek-Noord, generative AI, CBS, PDOK, OpenStreetMap, TNO" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Policy Compass</title>
+  <link rel="alternate" hreflang="nl" href="https://www.gerritjandebruin.nl/nl/policy-compass.html" />
+  <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+
+<body class="bg-secondary container">
+  <main class="mt-4 bg-light rounded-4 p-3">
+    <div class="row justify-content-between align-items-center">
+      <div class="col-md-auto">
+        <h1 class="display-3">Policy Compass</h1>
+      </div>
+      <div class="col-md-auto"><a type="button" class="btn btn-outline-primary float-end" href=".">Home</a></div>
+    </div>
+    <div class="row">
+      <div class="col-12">
+        <p class="mt-3">Which spatial choices connect goals from different policy domains best, with a healthy living environment as the guiding principle? Policy Compass is a proof of concept that helps answer that question. It combines open data from several domains (environment, energy, mobility, climate, traffic, housing and safety) and presents suggestions for spatial development in a clear dashboard.</p>
+        <p>The case is Limbeek-Noord, a neighbourhood in Eindhoven that will soon be redeveloped. The starting point is more greenery, while looking for synergies that also improve the other domains. The dashboard scores scenarios, such as maximal greening, on themes like green space, noise and air quality, distance to basic services, socio-economic status, loneliness, stress and healthy life years, and shows them on a map.</p>
+        <p>An advisor built on a large language model answers questions about the neighbourhood and cites its sources: pages from policy documents and the indicators it used. The data come from CBS, PDOK, OpenStreetMap and data.eindhoven.nl. I built the application, which runs in Azure.</p>
+        <h5 class="mt-4">Try it:</h5>
+        <p class="d-flex flex-wrap gap-1">
+          <a href="/pc/" class="btn btn-primary" role="button" target="_blank">Policy Compass (in Dutch)</a>
+        </p>
+      </div>
+    </div>
+  </main>
+</body>
