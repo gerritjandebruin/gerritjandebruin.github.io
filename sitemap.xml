@@ -40,11 +40,6 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.gerritjandebruin.nl/nl/ai-readiness.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.gerritjandebruin.nl/ai-readiness.html"/>
   </url>
-  <url>
-    <loc>https://www.gerritjandebruin.nl/policy-compass.html</loc>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://www.gerritjandebruin.nl/nl/policy-compass.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.gerritjandebruin.nl/policy-compass.html"/>
-  </url>
   <url><loc>https://www.gerritjandebruin.nl/cv.html</loc></url>
   <url><loc>https://www.gerritjandebruin.nl/home-assistant/</loc></url>
 </urlset>
