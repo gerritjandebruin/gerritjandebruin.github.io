@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 20 480 190" role="img" aria-label="Data and code feeding into AI">
+  <rect y="20" width="480" height="190" fill="#e9ecef"/>
+  <!-- data: a table of measurements -->
+  <g fill="#001158">
+    <rect x="40" y="62" width="96" height="16" rx="3"/>
+    <rect x="40" y="88" width="96" height="12" rx="3" opacity="0.55"/>
+    <rect x="40" y="110" width="96" height="12" rx="3" opacity="0.55"/>
+    <rect x="40" y="132" width="96" height="12" rx="3" opacity="0.55"/>
+    <rect x="40" y="154" width="96" height="12" rx="3" opacity="0.55"/>
+  </g>
+  <!-- code -->
+  <g fill="none" stroke="#001158" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="196,82 168,114 196,146"/>
+    <polyline points="252,82 280,114 252,146"/>
+    <line x1="234" y1="76" x2="214" y2="152"/>
+  </g>
+  <!-- connections into the network -->
+  <g stroke="#3d72d9" stroke-width="3" opacity="0.7">
+    <line x1="146" y1="114" x2="160" y2="114"/>
+    <line x1="292" y1="114" x2="318" y2="88"/>
+    <line x1="292" y1="114" x2="318" y2="140"/>
+    <line x1="318" y1="88" x2="370" y2="114"/>
+    <line x1="318" y1="140" x2="370" y2="114"/>
+    <line x1="318" y1="88" x2="318" y2="140"/>
+  </g>
+  <g fill="#3d72d9">
+    <circle cx="318" cy="88" r="8"/>
+    <circle cx="318" cy="140" r="8"/>
+  </g>
+  <!-- AI sparkle -->
+  <g fill="#001158">
+    <path d="M400 60 C405 100 414 109 444 114 C414 119 405 128 400 168 C395 128 386 119 356 114 C386 109 395 100 400 60 Z"/>
+    <path d="M446 54 C448 68 451 71 462 73 C451 75 448 78 446 92 C444 78 441 75 430 73 C441 71 444 68 446 54 Z" opacity="0.7"/>
+  </g>
+</svg>
