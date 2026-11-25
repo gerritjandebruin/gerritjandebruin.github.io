@@ -31,6 +31,11 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.gerritjandebruin.nl/erju.html"/>
   </url>
   <url>
+    <loc>https://www.gerritjandebruin.nl/innova58.html</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://www.gerritjandebruin.nl/nl/innova58.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gerritjandebruin.nl/innova58.html"/>
+  </url>
+  <url>
     <loc>https://www.gerritjandebruin.nl/ghg-air-quality.html</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://www.gerritjandebruin.nl/nl/broeikasgassen-luchtkwaliteit.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.gerritjandebruin.nl/ghg-air-quality.html"/>
