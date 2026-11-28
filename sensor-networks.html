@@ -7,7 +7,7 @@
   <meta name="description"
     content="We employ several sensor networks, able to measure hyper-local several atmospheric species." />
   <meta name="keywords"
-    content="ILM2, sensor network, urban air quality, Eindhoven, Zuid-Oost Brabant, NO2, PM1, PM2P5, PM10, local, CAIREbox, city air quality" />
+    content="ILM2, sensor network, urban air quality, Eindhoven, Zuid-Oost Brabant, NO2, PM1, PM2P5, PM10, local, CAIREbox, Caire, Caire@Home, CO2, indoor air quality, city air quality" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
 
   <title>Sensor networks</title>
@@ -43,6 +43,7 @@
           Brabant.</p>
         <p>Currently, I am modernising the data platform behind this network, while the network moves from ILM2 to its successor ILM3.</p>
         <p>Part of that is open access to the measurements. The <a href="https://api.dustmonitoring.nl/en">particulate matter API</a> serves the data of the CAIREboxes as JSON over HTTPS. Its new version follows the open standard <a href="https://www.ogc.org/standards/sensorthings/">OGC SensorThings API 1.1</a>, so existing SensorThings clients and libraries work with it directly, and units, positions and sensor descriptions are part of the data model. It passes the official OGC conformance tests. The older OData version keeps working for existing users.</p>
+        <p>Besides the CAIREboxes, the same platform serves two smaller sensors that ECN (part of TNO since 2018) <a href="https://engineersonline.nl/caire-sensoren-voor-meten-luchtkwaliteit-in-productie/" target="_blank">brought to market</a> for companies, schools, day-care centres and residents. The Caire measures particulate matter indoors or outdoors, and several Caires can form a network. The Caire@Home measures particulate matter and CO2 indoors, at home, in the office or in a classroom, so you know when to ventilate. I also maintain the web application and data intake behind these devices.</p>
       </div>
       <div class="col-lg-2"><img src="images/ilm2.jpg" class="rounded-4 mx-auto d-block" alt="ILM2 network"
           style="max-width: 150px;" /></div>
@@ -56,6 +57,8 @@
             role="button">TNO</a>
           <a href="https://ilm2.site.dustmonitoring.nl/" class="btn btn-primary" role="button">Real-time dashboard</a>
           <a href="https://api.dustmonitoring.nl/en" class="btn btn-primary" role="button">API</a>
+          <a href="https://engineersonline.nl/caire-sensoren-voor-meten-luchtkwaliteit-in-productie/" class="btn btn-primary"
+            role="button">Caire</a>
         </p>
       </div>
     </div>
